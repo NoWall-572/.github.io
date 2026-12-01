@@ -1,10 +1,14 @@
 # Icon Sources
 
+- `hugging-face.svg`: official full-color Hugging Face logo, from the Hugging Face brand assets.
+  https://huggingface.co/brand
 - `acl-anthology.svg`: Lucide book-open, ISC license; rendered in red.
   https://github.com/lucide-icons/lucide/blob/main/icons/book-open.svg
 - `dblp.svg` and `semantic-scholar.svg`: Simple Icons, CC0-1.0; brand colors.
   https://github.com/simple-icons/simple-icons/blob/develop/icons/dblp.svg
   https://github.com/simple-icons/simple-icons/blob/develop/icons/semanticscholar.svg
+- `ieee.svg`: Simple Icons IEEE, CC0-1.0; rendered in IEEE blue.
+  https://github.com/simple-icons/simple-icons/blob/develop/icons/ieee.svg
 - `graduation-cap.svg`: Lucide graduation-cap, ISC license.
   https://github.com/lucide-icons/lucide/blob/main/icons/graduation-cap.svg
 - `github.svg`: GitHub Octicons mark-github-24, MIT license.
